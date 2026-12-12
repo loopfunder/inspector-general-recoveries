@@ -1,0 +1,7 @@
+Inspector General Recovery Tracker
+Did an audit lead to a refund? Follow a recommendation from the original finding to the agency response and the benefit the inspector general documented.
+
+Open https://loopfunder.github.io/inspector-general-recoveries/ for the source links and methods.
+Download release/records.json for full comparisons, release/records.csv for values and catalog.json for file hashes. Find canonical submissions under data/dNNN/data.json.
+The original comparisons are CC0-1.0. Code is Apache-2.0. Consult each publisher for terms on underlying sources.
+Benefit figures run through March 2024 and recommendation status is dated May 1, 2024 unless noted. Closing a recommendation does not prove a refund.

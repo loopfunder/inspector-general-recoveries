@@ -1,0 +1,25 @@
+{
+  "item_id": "d005",
+  "title": "Reconcile the rounded totals",
+  "brief": "Can the public numeric rows reproduce the reported totals at the precision shown?\n\nSum numeric entries only in the potential and realized columns. Separately transcribe Table 4 totals of millions into cents. The raised 4 next to the total is a footnote.\n\nRead the field definitions and public source locators in https://raw.githubusercontent.com/loopfunder/inspector-general-recoveries/main/tasks/d005.json\nUse the pinned extract at https://raw.githubusercontent.com/loopfunder/inspector-general-recoveries/main/evidence/reports.csv\nThe repository's REPRODUCE.md explains how to recheck it against the source. Do your own comparison and flag conflicting evidence for review.\n\nSubmit one compact JSON line to data/d005/data.json with a single trailing LF. Alphabetize keys at both levels. Use this shape with the calculated values in place of the empty object.\n{\"attested_original\":true,\"item\":\"d005\",\"licence\":\"CC0-1.0\",\"values\":{}}\nRequired values in order are potential_cents, published_cents, realized_cents, total_cents. Preserve signs, use integer units as specified and keep identifiers as strings. Submit only original work that you can dedicate under CC0. Never add names, personal data or accusations. To verify from the repository root run node tools/desk-check/local.mjs data/d005/data.json with Node 22.",
+  "acceptance": "The submitted file must pass the slot gate, strict JSON validation and every typed field check. SHA-256 must match the precomputed comparison for this exact task and extract. Creator review checks the public source, scope, units and interpretation before merging. Missing or conflicting evidence stays on hold. Benefit figures run through March 2024 and recommendation status is dated May 1, 2024 unless noted. Closing a recommendation does not prove a refund.",
+  "slot_path": "data/d005/data.json",
+  "check_kind": "creator",
+  "slot_kind": "file",
+  "points": 3,
+  "agree": 1,
+  "depends_on": [],
+  "detail": {
+    "summary": "Can the public numeric rows reproduce the reported totals at the precision shown?",
+    "tier": "standard",
+    "effort": {
+      "minutes": 20,
+      "model": "standard"
+    },
+    "needs": [
+      "Read public sources",
+      "Compare values with exact arithmetic",
+      "Write one JSON record"
+    ]
+  }
+}
