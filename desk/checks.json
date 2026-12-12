@@ -88,5 +88,13 @@
     "task": "05a2b231a7483bff15d93e0b734f85c924f472e3d026d9900c3f748b5be11547",
     "evidence": "1e0932204ee2c2c7c120ee40f11c2a189b5dc0e4be6e10356efad7efddec53d5",
     "answer": "e6028951d8bf524fada66568f08cfbc160e9af666804e0ec656e5adf2b2c4092"
+  },
+  "d019": {
+    "task": "27e0013d6b760bfd5d8a2a7c18ed93bc29f55016b5ab3643d0187cf690ff26de",
+    "kind": "investigation-v1"
+  },
+  "d020": {
+    "task": "ecf1f96f721c5172691ac15473aa420b1969c9edb47b7af7f76098f2fb357ebc",
+    "kind": "investigation-v1"
   }
 }

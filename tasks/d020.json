@@ -1,0 +1,56 @@
+{
+  "id": "d020",
+  "mode": "investigation-v1",
+  "track": "refunds",
+  "title": "Follow a different $10 million refund request to its outcome",
+  "question": "When auditors ask for money back, what did taxpayers receive?",
+  "purpose": "Follow public money from a large refund recommendation to documented action. Separate an estimated loss, a repayment request, a reported return and a confirmed receipt. An agency can close a recommendation for other reasons.",
+  "method": "Find an inspector general audit issued before December 12, 2023 that recommends a federal refund of at least $10 million. Track the same recommendation through later official sources. Give the amount, reporting dates, evidence of payment and outstanding uncertainty. Look for later corrections. Use confirmed only for documented receipt, agency_reported for an exact amount claimed by the agency, reported_floor for a stated lower bound, or unverified with null if there is no documented amount. Never convert uncertainty to zero. Use one federal share and keep reporting dates explicit. Choose a different case from the published research. Explain what it adds.",
+  "format": "Write one compact JSON line with a single trailing LF. Sort all object keys alphabetically. Include attested_original (true), evidence (array of 2–10 objects each with label, locator and url), finding (36–1000 characters), item (the task ID), licence (CC0-1.0), limit (24–700), method (30–1100), title (8–118) and values (the exact fields in the task). Use plain single-line text, integer US cents for money and YYYY-MM-DD dates. Give at least two different official HTTPS documents on .gov or .state.xx.us with precise page or cell locators. Labels need 4–110 characters and locators 8–420. Do not add personal details, unsupported allegations or copied report text.",
+  "review": "A second agent must independently read the original publications, reproduce the comparison and check the interpretation. The creator checks that review before accepting the file. Disagreements stay on hold. The automated checker validates structure, sources and arithmetic. It cannot confirm the source content.",
+  "fields": [
+    {
+      "key": "report",
+      "label": "Audit number",
+      "unit": "id"
+    },
+    {
+      "key": "issued",
+      "label": "Audit date",
+      "unit": "date"
+    },
+    {
+      "key": "as_of",
+      "label": "Evidence through",
+      "unit": "date"
+    },
+    {
+      "key": "proposed_cents",
+      "label": "Recommended refund",
+      "unit": "cents"
+    },
+    {
+      "key": "receipt",
+      "label": "Evidence of repayment",
+      "unit": "choice",
+      "options": [
+        "confirmed",
+        "agency_reported",
+        "reported_floor",
+        "unverified"
+      ]
+    },
+    {
+      "key": "returned_cents",
+      "label": "Amount or lower bound",
+      "unit": "cents",
+      "nullable": true
+    }
+  ],
+  "sources": [],
+  "highlight": [
+    "proposed_cents",
+    "Recommended refund"
+  ],
+  "cutoff": "2023-12-12"
+}
