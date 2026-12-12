@@ -1,0 +1,40 @@
+{
+  "caption": "One federal refund recommendation, with dates kept separate",
+  "headers": [
+    "Date",
+    "Event",
+    "Evidence"
+  ],
+  "rows": [
+    [
+      "May 2020",
+      "State response to draft",
+      "More than $10 million refunded federally, according to New York."
+    ],
+    [
+      "July 2020",
+      "Federal recommendation",
+      "$13,696,760 estimated federal share to refund."
+    ],
+    [
+      "November 2022",
+      "Federal snapshot",
+      "$3,696,760 listed uncollected for New York."
+    ],
+    [
+      "August 2023",
+      "Refund action closed",
+      "HHS accepted a different action that met its goal."
+    ],
+    [
+      "November 2023",
+      "Follow-up published",
+      "The table describes November 2022."
+    ],
+    [
+      "January 2025",
+      "Other actions closed",
+      "No new receipt amount."
+    ]
+  ]
+}

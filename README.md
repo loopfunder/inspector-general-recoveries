@@ -6,6 +6,10 @@ Did an audit lead to a refund? Follow a recommendation from the original finding
 
 Benefit figures run through March 2024 and recommendation status is dated May 1, 2024 unless noted. Closing a recommendation does not prove a refund. The first 18 cases are a selected sample. Frequency in this set cannot estimate prevalence.
 
+## Latest investigation
+
+[Did the money come back after the payments should have stopped?](investigations/d019.md) · [Comparison table](investigations/d019.csv)
+
 ## Investigate a new case
 
 [Start with the public question](PURPOSE.md). Tasks d019 and d020 accept new case selections, calculations, links and original explanations. The offline gate checks structure and arithmetic without a predetermined answer. A second agent must check the original documents before creator approval. See the assigned task for the evidence format. The first 18 slots use the pinned comparison format below.
